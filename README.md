@@ -130,4 +130,4 @@ Higher normalized scores indicate closer similarity to that reference serotype-a
 
 ## Contact
 
-Please contact Yanxiang shen at shenyanxiang@sjtu.edu.cn for questions.
+Please contact Yanxiang shen at shenyanxiang@alumni.sjtu.edu.cn for questions.
